@@ -10,9 +10,9 @@ series: Passionszeit 2022
 summary: "Man kann sich nicht aussuchen wie man stirbt. Jesu qualvoller Tod am Kreuz führt zu ganz unterschiedlichen Interpretationen? Hat er versagt? Ist er ein unnötiges Opfer irgendeiner Macht? Nein, er ist Immanuel. Gott mit uns. Weil er meinen Tod stirbt, kann ich zuversichtlich leben und sterben."
 source: pfarrplaner
 source_id: "269@www.pfarrplaner.de"
-cover: cover.jpg
+cover: kreuzestod.jpg
 cover_alt: "Titelbild zur Predigt \"Kreuzestod\"."
-audio: audio.mp3
+audio: kreuzestod.mp3
 audio_duration: "15:15"
 legacy_id: 269
 events:
